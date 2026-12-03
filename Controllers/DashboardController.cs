@@ -12,7 +12,7 @@ namespace StuddyBuddy.Controllers
     [ApiController]
     public class DashboardController : ControllerBase
     {
-
+        //mine-Gontse .S
         private readonly AppDbContext _db;
 
         public DashboardController(AppDbContext db) => _db = db;
@@ -44,7 +44,7 @@ namespace StuddyBuddy.Controllers
                 .OrderBy(t => t.Deadline)
                 .Take(5)
                 .ToListAsync();
-
+            //gONTSE.S
             var nextTest = await _db.StudyTests
                 .Include(t => t.Subject)
                 .Where(t => t.TestDate >= now)
