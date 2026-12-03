@@ -1,0 +1,6 @@
+@StuddyBuddy_HostAddress = http://localhost:5211
+
+GET {{StuddyBuddy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
